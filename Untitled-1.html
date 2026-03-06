@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Harshavardhan Reddy | Portfolio</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI;
+}
+
+body{
+background:#f6f8fc;
+color:#333;
+}
+
+
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 60px;
+background:#111;
+color:white;
+}
+
+nav h2{
+color:#00d9ff;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+}
+
+
+
+.hero{
+display:flex;
+justify-content:space-around;
+align-items:center;
+flex-wrap:wrap;
+padding:80px;
+background:linear-gradient(120deg,#00c6ff,#0072ff);
+color:white;
+}
+
+.hero img{
+width:250px;
+border-radius:12px;
+}
+
+.hero-text{
+max-width:500px;
+}
+
+.hero-text h1{
+font-size:42px;
+margin-bottom:10px;
+}
+
+
+
+section{
+padding:70px 60px;
+}
+
+h2{
+text-align:center;
+margin-bottom:40px;
+color:#0072ff;
+}
+
+
+
+.about p{
+max-width:750px;
+margin:auto;
+text-align:center;
+line-height:1.7;
+}
+
+/* SKILLS */
+
+.skills{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.skill{
+background:white;
+padding:15px 25px;
+border-radius:8px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* PROJECTS */
+
+.projects{
+background:#eef3f8;
+}
+
+.project-card{
+background:white;
+max-width:800px;
+margin:auto;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.project-card img{
+width:100%;
+border-radius:10px;
+margin-top:20px;
+}
+
+/* EDUCATION */
+
+.education{
+text-align:center;
+line-height:1.8;
+}
+
+/* GOOGLE MAP */
+
+.map{
+margin-top:30px;
+display:flex;
+justify-content:center;
+}
+
+/* CONTACT */
+
+.contact{
+background:#111;
+color:white;
+text-align:center;
+padding:50px;
+}
+
+footer{
+background:black;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+
+<nav>
+
+<h2>Harsha.dev</h2>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+
+<div class="hero">
+
+<div class="hero-text">
+
+<h1>Patlolla Harshavardhan Reddy</h1>
+
+<p>Python Learner • Web Developer • Future Software Engineer</p>
+
+<p>B.Tech CSE (AI & ML) student passionate about building websites and software solutions.</p>
+
+</div>
+
+<img src="profile.jpg" alt="Harshavardhan">
+
+</div>
+
+
+
+<section id="about" class="about">
+
+<h2>About Me</h2>
+
+<p>
+I am a passionate learner interested in programming,
+web development, and building useful digital products.
+I enjoy solving problems and creating meaningful
+projects while continuously improving my technical skills.
+My goal is to grow as a software developer and contribute
+to impactful technology solutions.
+</p>
+
+</section>
+
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<div class="skills">
+
+<div class="skill">Python Basics</div>
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">Web Development</div>
+<div class="skill">Problem Solving</div>
+
+</div>
+
+</section>
+
+
+
+<section id="projects" class="projects">
+
+<h2>Projects</h2>
+
+<div class="project-card">
+
+<h3>Organic Homemade Food Website</h3>
+
+<p>
+A responsive website built using HTML and CSS that showcases
+organic food items and homemade products. The website promotes
+healthy living using natural ingredients.
+</p>
+
+<img src="https://images.unsplash.com/photo-1505576399279-565b52d4ac71">
+
+</div>
+
+
+
+<!-- EDUCATION -->
+
+<section id="education">
+
+<h2>Education</h2>
+
+<div class="education">
+
+<p><b>B.Tech – CSE (AI & ML)</b><br>
+GITAM University Hyderabad<br>
+CGPA: 6.5</p>
+
+<br>
+
+<p><b>Diploma – Mechanical Engineering</b><br>
+CIPET Hyderabad<br>
+CGPA: 8.0</p>
+
+<br>
+
+<p><b>SSC (10th)</b><br>
+L.C.G.T.H.S Hyderabad<br>
+CGPA: 7.7</p>
+
+</div>
+
+</section>
+
+
+
+<section id="contact" class="contact">
+
+<h2>Contact</h2>
+
+<p>Email: pharshav@gitam.in</p>
+
+<p>Phone: 6305171693 | 9705854989</p>
+
+<p>Address: Sriram Nagar, Gajularamaram, Hyderabad</p>
+
+<div class="map">
+
+<iframe
+src="https://maps.google.com/maps?q=gajularamaram%20hyderabad&t=&z=13&ie=UTF8&iwloc=&output=embed"
+width="600"
+height="300"
+style="border:0;">
+</iframe>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Patlolla Harshavardhan Reddy | Portfolio
+
+</footer>
+
+</body>
+</html>
+
+
+web application/stitch/projects/8137828714368378750/screens/9067404096768968346
